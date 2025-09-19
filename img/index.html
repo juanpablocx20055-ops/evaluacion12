@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Panadería Dulce Hogar</title>
+  <meta name="description" content="Panadería Dulce Hogar — Pan fresco, artesanal y hecho con amor." />
+  <style>
+    :root{
+      --accent:#d4a373;
+      --accent-2:#ffebc2;
+      --bg:#fff8f0;
+      --card:#ffffff;
+      --muted:#5a4635;
+      --maxw:1100px;
+      font-family: "Segoe UI", system-ui, sans-serif;
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{background:var(--bg);color:#3c2f2f;line-height:1.5}
+    a{text-decoration:none;color:inherit}
+    .container{max-width:var(--maxw);margin:0 auto;padding:28px}
+
+    /* NAV */
+    header{position:sticky;top:0;z-index:40;background:#fff;border-bottom:1px solid #eee}
+    .navwrap{display:flex;align-items:center;justify-content:space-between;padding:14px}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:56px;height:56px;border-radius:50%;background:linear-gradient(135deg,var(--accent),var(--accent-2));display:flex;align-items:center;justify-content:center;font-weight:700;color:#5a3d20}
+    nav ul{display:flex;gap:18px;list-style:none}
+    nav a{padding:8px 12px;border-radius:6px;font-weight:600;color:#5a3d20}
+    nav a:hover{background:var(--accent);color:white}
+
+    /* HERO / BANNER */
+    .hero{
+      height:70vh;
+      display:flex;
+      align-items:center;
+      border-radius:16px;
+      overflow:hidden;
+      position:relative;
+      margin-top:12px;
+      background: url(pan-recien-horneado-sobre-fondo-de-madera-con-textura.jpg) center/cover no-repeat;
+    }
+    .hero::after{
+      content:"";
+      position:absolute;left:0;top:0;width:100%;height:100%;
+      background: rgba(0,0,0,0.4);
+    }
+    .hero-inner{position:relative;z-index:2;padding:48px;color:white}
+    .hero h1{font-size:42px;margin-bottom:12px}
+    .lead{font-size:18px;margin-bottom:20px}
+    .btn{background:var(--accent);color:white;padding:12px 18px;border-radius:8px;font-weight:700}
+    .btn:hover{background:#b07d53}
+
+    /* CARDS */
+    .card{background:var(--card);padding:20px;border-radius:12px;box-shadow:0 4px 14px rgba(0,0,0,0.08)}
+
+    /* GRID */
+    .grid-2{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:22px}
+
+    /* SERVICES */
+    .services{display:flex;flex-direction:column;gap:12px;text-align:left}
+    .service-item{display:flex;gap:12px;align-items:flex-start}
+    .icon{width:50px;height:50px;border-radius:8px;background:var(--accent);color:white;display:flex;align-items:center;justify-content:center;font-weight:700}
+
+    /* PRODUCTS */
+    .products{display:flex;gap:16px;flex-wrap:wrap;margin-top:12px}
+    .product{flex:1 1 220px;padding:14px;border-radius:12px;background:#fff;border:1px solid #eee;text-align:left}
+    .price{font-weight:900;color:var(--accent);margin-top:10px}
+
+    /* GALLERY */
+    .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:12px}
+    .gallery img{width:100%;height:220px;object-fit:cover;border-radius:12px}
+
+    /* CONTACT */
+    .contact-grid{display:grid;grid-template-columns:1fr 360px;gap:18px;margin-top:12px}
+    form{display:flex;flex-direction:column;gap:12px}
+    input,textarea{border:1px solid #ccc;padding:12px;border-radius:8px}
+    textarea{min-height:140px}
+    .contact-card{padding:16px;border-radius:12px;background:#fff;border:1px solid #eee}
+
+    footer{margin-top:28px;padding:20px;text-align:center;background:#7f5539;color:white;border-radius:12px}
+
+    /* WhatsApp floating */
+    .whatsapp-fab{position:fixed;right:18px;bottom:22px;background:#25D366;width:64px;height:64px;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 20px rgba(0,0,0,0.4);z-index:60}
+    .whatsapp-fab img{width:32px;height:32px}
+
+    /* responsive */
+    @media (max-width:980px){
+      .grid-2{grid-template-columns:1fr}
+      .contact-grid{grid-template-columns:1fr}
+      .gallery img{height:160px}
+      nav ul{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="navwrap container">
+      <div class="brand">
+        <div class="logo">🍞</div>
+        <div>
+          <div style="font-weight:800">Panadería Dulce Hogar</div>
+          <div style="font-size:13px;color:#7f5539">Pan fresco todos los días</div>
+        </div>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#servicios">Servicios</a></li>
+          <li><a href="#productos">Productos</a></li>
+          <li><a href="#galeria">Galería</a></li>
+          <li><a href="#contacto">Contáctanos</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- HERO / BANNER -->
+    <section id="inicio" class="hero">
+      <div class="hero-inner">
+        <h1>El sabor casero que enamora</h1>
+        <p class="lead">Pan artesanal, repostería fina y café recién preparado en un lugar acogedor.</p>
+        <a class="btn" href="#productos">Ver productos</a>
+      </div>
+    </section>
+
+    <!-- HISTORIA + SERVICIOS -->
+    <section style="margin-top:22px">
+      <div class="grid-2">
+        <div class="card">
+          <h2>Nuestra Historia</h2>
+          <p style="margin-top:8px">Nacimos con el sueño de compartir pan recién hecho con nuestra comunidad. Desde 1990 ofrecemos calidad, tradición y mucho amor en cada receta.</p>
+        </div>
+
+        <div class="card">
+          <h2 id="servicios">Servicios</h2>
+          <div class="services" style="margin-top:12px">
+            <div class="service-item"><div class="icon">🥖</div><div><b>Pan artesanal</b><br><span style="color:#5a4635">Hecho cada madrugada con ingredientes frescos.</span></div></div>
+            <div class="service-item"><div class="icon">🍰</div><div><b>Repostería fina</b><br><span style="color:#5a4635">Tortas, postres y galletas irresistibles.</span></div></div>
+            <div class="service-item"><div class="icon">☕</div><div><b>Cafetería</b><br><span style="color:#5a4635">Café especial para acompañar tu momento.</span></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRODUCTOS -->
+    <section id="productos" style="margin-top:18px">
+      <h2>Productos destacados</h2>
+      <div class="products">
+        <div class="product"><b>Pan francés</b><div class="price">$2.000</div></div>
+        <div class="product"><b>Croissant</b><div class="price">$3.500</div></div>
+        <div class="product"><b>Torta de chocolate</b><div class="price">$25.000</div></div>
+        <div class="product"><b>Café especial</b><div class="price">$4.000</div></div>
+      </div>
+    </section>
+
+    <!-- GALERÍA -->
+    <section id="galeria" style="margin-top:18px">
+      <h2>Galería</h2>
+      <div class="gallery">
+       <img src="pan madre.jpg" alt=""> 
+       <img src="descarga (2).jpg" alt="">
+       <img src="images.jpg" alt="">
+       <img src="descarga (3).jpg" alt="">
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto" style="margin-top:18px">
+      <h2>Contáctanos</h2>
+      <div class="contact-grid">
+        <div class="card">
+          <form>
+            <input type="text" placeholder="Nombre">
+            <input type="email" placeholder="Correo electrónico">
+            <textarea placeholder="Tu mensaje"></textarea>
+            <button class="btn" type="button">Enviar</button>
+          </form>
+        </div>
+        <aside class="contact-card">
+          <h3>Información</h3>
+          <p>📍 Calle 123 #45-67, Medellín</p>
+          <p>📞 +57 3011146039</p>
+          <p>✉️ contacto@dulcehogar.com</p>
+        </aside>
+      </div>
+    </section>
+
+    <footer>
+      © 2025 Panadería Dulce Hogar — Hecho con amor 🥐
+    </footer>
+  </main>
+
+  <!-- WhatsApp FAB -->
+  <a class="whatsapp-fab" href="https://wa.me/573011146039?text=Hola%20Panaderia%2C%20quiero%20hacer%20un%20pedido" target="_blank">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+  </a>
+</body>
+</html>
